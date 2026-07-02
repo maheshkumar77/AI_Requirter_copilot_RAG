@@ -1,0 +1,337 @@
+Python
+Java
+C
+C++
+C#
+JavaScript
+TypeScript
+Go
+Rust
+Kotlin
+Swift
+PHP
+Ruby
+Scala
+R
+MATLAB
+Perl
+Dart
+
+HTML
+HTML5
+CSS
+CSS3
+SASS
+SCSS
+Bootstrap
+Tailwind CSS
+Material UI
+Ant Design
+
+React
+React.js
+Redux
+Redux Toolkit
+Next.js
+Angular
+Vue.js
+Nuxt.js
+Svelte
+jQuery
+
+Node.js
+Express.js
+FastAPI
+Flask
+Django
+Spring Boot
+Spring MVC
+Hibernate
+ASP.NET
+Laravel
+
+REST API
+RESTful API
+GraphQL
+gRPC
+WebSocket
+JWT
+OAuth
+OAuth2
+Authentication
+Authorization
+
+MongoDB
+MySQL
+PostgreSQL
+SQLite
+MariaDB
+Oracle Database
+Microsoft SQL Server
+Redis
+Firebase
+Supabase
+
+Git
+GitHub
+GitLab
+Bitbucket
+
+Docker
+Kubernetes
+Jenkins
+GitHub Actions
+CI/CD
+Terraform
+Ansible
+Nginx
+Apache
+
+AWS
+Microsoft Azure
+Google Cloud Platform
+EC2
+S3
+Lambda
+CloudFormation
+CloudWatch
+IAM
+
+Linux
+Ubuntu
+Windows Server
+Shell Scripting
+Bash
+PowerShell
+
+Machine Learning
+Deep Learning
+Artificial Intelligence
+Data Science
+Computer Vision
+Natural Language Processing
+NLP
+Generative AI
+LLM
+Prompt Engineering
+
+TensorFlow
+PyTorch
+Keras
+Scikit-learn
+XGBoost
+LightGBM
+CatBoost
+
+Pandas
+NumPy
+SciPy
+Matplotlib
+Seaborn
+Plotly
+
+OpenCV
+Pillow
+YOLO
+Detectron2
+MMDetection
+
+NLTK
+spaCy
+Gensim
+TextBlob
+Transformers
+Sentence Transformers
+Hugging Face
+Tokenization
+Embedding
+Vector Embedding
+
+FAISS
+ChromaDB
+Pinecone
+Weaviate
+Milvus
+Qdrant
+
+LangChain
+LangGraph
+LlamaIndex
+CrewAI
+AutoGen
+
+OpenAI API
+Gemini API
+Claude API
+Groq API
+Cohere API
+
+RAG
+Fine Tuning
+LoRA
+PEFT
+Quantization
+Inference
+Model Serving
+
+SQL
+NoSQL
+Database Design
+Database Optimization
+Indexing
+
+Data Structures
+Algorithms
+Object Oriented Programming
+Design Patterns
+System Design
+
+Microservices
+Monolithic Architecture
+Event Driven Architecture
+
+RabbitMQ
+Apache Kafka
+ActiveMQ
+
+Unit Testing
+Integration Testing
+PyTest
+JUnit
+Selenium
+Playwright
+Cypress
+
+Agile
+Scrum
+Kanban
+Jira
+Confluence
+
+VS Code
+PyCharm
+IntelliJ IDEA
+Eclipse
+
+Figma
+Adobe XD
+
+Socket.IO
+WebRTC
+
+Blockchain
+Ethereum
+Solidity
+Web3
+
+Android
+Android Studio
+Jetpack Compose
+Flutter
+React Native
+Expo
+
+Pydantic
+SQLAlchemy
+Alembic
+Celery
+Gunicorn
+Uvicorn
+
+OCR
+Tesseract OCR
+PDF Parsing
+PyPDF
+pdfplumber
+
+Image Processing
+Speech Recognition
+Speech Synthesis
+Recommendation Systems
+Time Series Forecasting
+
+Computer Networks
+Operating Systems
+Cyber Security
+Cryptography
+
+ElasticSearch
+Logstash
+Kibana
+
+Apache Spark
+Hadoop
+Hive
+Airflow
+
+Big Data
+ETL
+Data Warehousing
+
+Excel
+Power BI
+Tableau
+
+API Development
+Backend Development
+Frontend Development
+Full Stack Development
+Software Development
+Cloud Computing
+DevOps
+MLOps
+
+Model Deployment
+Model Monitoring
+Model Evaluation
+
+Data Cleaning
+Feature Engineering
+Hyperparameter Tuning
+Cross Validation
+
+Regression
+Classification
+Clustering
+Dimensionality Reduction
+
+CNN
+RNN
+LSTM
+GRU
+Transformer
+BERT
+RoBERTa
+DistilBERT
+MiniLM
+T5
+GPT
+Llama
+Mistral
+Gemma
+
+Attention Mechanism
+Self Attention
+Positional Encoding
+
+Object Detection
+Image Segmentation
+Image Classification
+
+Named Entity Recognition
+NER
+Text Classification
+Question Answering
+Semantic Search
+Similarity Search
+
+Resume Parsing
+ATS
+Information Extraction
+
+FastAPI Security
+CORS
+Middleware
+Async Programming
+Multithreading
+Multiprocessing

@@ -1,0 +1,101 @@
+jobdescrbition="AI/ML Engineer Job Description
+Company
+
+VisionAI Labs Pvt. Ltd.
+
+Job Title
+
+AI/ML Engineer
+
+Location
+
+Hyderabad, Telangana, India
+
+Employment Type
+
+Full-Time
+
+Experience Required
+
+1–3 Years
+
+Salary
+
+₹8 LPA – ₹14 LPA
+
+About the Company
+
+VisionAI Labs develops AI-powered products for healthcare, education, and enterprise automation. We work on Large Language Models (LLMs), Computer Vision, NLP, and Generative AI applications.
+
+Job Summary
+
+We are seeking an AI/ML Engineer with experience in machine learning, deep learning, natural language processing, and computer vision. The candidate will develop AI models, optimize machine learning pipelines, and deploy production-ready APIs.
+
+Required Skills
+Python
+NumPy
+Pandas
+Scikit-learn
+TensorFlow
+PyTorch
+OpenCV
+NLTK
+spaCy
+Hugging Face Transformers
+Sentence Transformers
+FAISS
+LangChain
+FastAPI
+SQL
+MongoDB
+Docker
+Git
+Linux
+Data Structures
+Machine Learning
+Deep Learning
+NLP
+Computer Vision
+Prompt Engineering
+Preferred Skills
+RAG (Retrieval-Augmented Generation)
+Vector Databases
+ChromaDB
+Pinecone
+Weaviate
+AWS SageMaker
+Azure AI
+MLflow
+Kubernetes
+Roles & Responsibilities
+Build machine learning models.
+Train and evaluate deep learning models.
+Develop NLP and Computer Vision applications.
+Build RAG pipelines using LLMs.
+Create embedding-based search systems.
+Deploy AI models using FastAPI.
+Optimize inference performance.
+Fine-tune transformer models.
+Work with vector databases.
+Collaborate with data scientists and software engineers.
+Monitor production AI systems.
+Educational Qualification
+B.Tech/M.Tech in Computer Science, AI, Data Science, or related field.
+Strong academic or personal AI/ML projects.
+Benefits
+Health Insurance
+Flexible Working Hours
+Hybrid Work
+AI Research Budget
+Conference Sponsorship
+Performance Bonus
+Certification Reimbursement
+
+These two job descriptions are ideal for testing your ATS project because they contain:
+
+Skills (for skill matching)
+Experience requirements
+Education requirements
+Preferred skills
+Responsibilities (for semantic similarity with resume content)
+Keywords commonly used by ATS systems"
